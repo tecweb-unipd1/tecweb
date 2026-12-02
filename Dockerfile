@@ -1,4 +1,4 @@
-FROM php:8.1-apache
+FROM php:8.2.35-apache
 RUN docker-php-ext-install mysqli
 
 RUN usermod -u 1000 www-data
